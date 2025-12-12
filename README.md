@@ -2,6 +2,9 @@
 
 A modern, scalable web application built with Next.js 14, TailwindCSS (v4), and SQLite (via Prisma), featuring robust authentication and a dashboard for managing trade notes.
 
+## Live Demo
+Check out the live application here: [https://prime-trade-phi.vercel.app/](https://prime-trade-phi.vercel.app/)
+
 ## Features
 
 - **Authentication**: Secure Register/Login with JWT (HTTP-Only cookies) and Password Hashing (bcrypt).
